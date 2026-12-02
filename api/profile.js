@@ -1,7 +1,7 @@
 // Artist portfolio content that each artist edits from /studio: profile picture, cover, phone,
 // experience highlights, tagline, bio, services, rates, photos and Instagram reels. Dates live in /api/availability.
 //
-// GET  /api/profile?artist=sunny-ali  -> public profile (the built-in default until first save)
+// GET  /api/profile?artist=saleem-salmani  -> public profile (the built-in default until first save)
 // GET  /api/profile?phones=1          -> { artists: {id: phone}, avatars: {id: src}, years: {id: '10+ Years'} } for the homepage
 // GET  /api/profile?photo=<key>       -> a photo saved in a private Blob store
 // POST /api/profile                   -> { verify } | { profile } with X-Artist + X-Artist-Pin

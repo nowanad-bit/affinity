@@ -12,7 +12,6 @@ import path from 'node:path';
 // The artists on the site. Ids match folder names and data-artist attributes.
 export const ARTISTS = [
   { id: 'neeraj-sidhu', name: 'Neeraj Sidhu', role: 'Bridal & occasion makeup' },
-  { id: 'sunny-ali', name: 'Sunny Ali', role: 'Senior hair artist' },
   { id: 'saleem-salmani', name: 'Saleem Salmani', role: 'Senior hair artist' },
   { id: 'imran-ahmad', name: 'Imran Ahmad', role: 'Senior hair artist' },
   { id: 'azeem-alvi', name: 'Azeem Alvi', role: 'Senior hair artist' },

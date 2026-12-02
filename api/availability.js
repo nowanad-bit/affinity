@@ -20,7 +20,6 @@ const KEY = 'availability.json';
 // The artists the admin can manage. Ids match data-artist attributes on the site.
 const ARTISTS = [
   { id: 'neeraj-sidhu', name: 'Neeraj Sidhu', role: 'Bridal & occasion makeup' },
-  { id: 'sunny-ali', name: 'Sunny Ali', role: 'Senior hair artist' },
   { id: 'saleem-salmani', name: 'Saleem Salmani', role: 'Senior hair artist' },
   { id: 'imran-ahmad', name: 'Imran Ahmad', role: 'Senior hair artist' },
   { id: 'azeem-alvi', name: 'Azeem Alvi', role: 'Senior hair artist' },
