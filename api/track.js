@@ -3,7 +3,7 @@
 // POST /api/track  body { v: visitorId, p: page, e: [[type, key], ...] }  (sent by assets/track.js)
 //
 // Counts go into one Redis hash per day (Chandigarh time), "a:YYYY-MM-DD", with fields like
-// "pv:sunny-ali" or "wa:salon", plus HyperLogLogs of visitor ids for unique visitor counts.
+// "pv:saleem-salmani" or "wa:salon", plus HyperLogLogs of visitor ids for unique visitor counts.
 // No IP address, name or phone number is stored. Days are kept for 400 days.
 
 import { isArtist, json } from './_store.js';

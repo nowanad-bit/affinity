@@ -1,7 +1,7 @@
 // Shows each artist's wait time and keeps booking dates on days they can take.
 // Reads /api/availability (set from /admin). If that fails, the site works as before.
 //
-//   [data-availability="sunny-ali"]   filled with "Next available: Sat, 15 Nov", weekly off days
+//   [data-availability="saleem-salmani"]   filled with "Next available: Sat, 15 Nov", weekly off days
 //                                     and the admin note
 //   form[data-booking]                date input limited to the chosen artist's open days.
 //                                     The artist comes from the selected <option data-artist>
