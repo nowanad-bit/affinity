@@ -262,12 +262,9 @@ section[id] { scroll-margin-top: 76px; }
 .artist-links a.book { background: var(--gold); color: #0b0b0b; border-color: var(--gold); }
 .artist-links a.book:hover { background: var(--gold-bright); color: #0b0b0b; }
 .artist-links svg { width: 16px; height: 16px; }
-/* Featured artist with a portfolio page: full-width card with a photo */
-.artist-feature { grid-column: 1 / -1; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 30px; align-items: center; padding: 22px; }
-.artist-feature .artist-photo { margin-bottom: 0; }
-.artist-feature .artist-body { display: grid; gap: 16px; max-width: 620px; }
-.artist-feature h3 { font-size: 2.3rem; }
-@media (max-width: 620px) { .artist-feature { grid-template-columns: 1fr; } .artist-feature .artist-links { flex-wrap: wrap; } .artist-feature .artist-links a.book { flex-basis: 100%; } }
+/* A card left alone on the last row sits in the middle */
+@media (min-width: 981px) { .team > .artist:last-child:nth-child(3n+1) { grid-column: 2; } }
+@media (max-width: 980px) and (min-width: 621px) { .team > .artist:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 11px); } }
 @media (max-width: 980px) { .team { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .team { grid-template-columns: 1fr; } }
 
@@ -488,14 +485,12 @@ html.motion .reveal.in { opacity: 1; transform: none; }
         <p>Message any artist directly on WhatsApp, or see their latest work on Instagram.</p>
       </div>
       <div class="team">
-        <article class="artist artist-feature reveal">
+        <article class="artist reveal">
           <div class="artist-photo" data-artist-photo="neeraj-sidhu"><img src="neeraj-sidhu/img/neeraj.jpg" alt="Neeraj Sidhu, bridal &amp; occasion makeup artist" width="420" height="560" loading="lazy"></div>
-          <div class="artist-body">
-            <div><p class="role">Bridal &amp; occasion makeup artist</p><h3>Neeraj Sidhu</h3></div>
-            <p><span class="years">9 years, 1000+ clients.</span> Bridal, engagement, reception, mehendi and party looks. See his portfolio and packages.</p>
-            <p class="availability" data-availability="neeraj-sidhu" hidden></p>
-            <div class="artist-links"><a class="book" href="neeraj-sidhu/">Portfolio &amp; prices</a><a href="https://wa.me/919501791259?text=Hi%20Neeraj%2C%20I%20found%20you%20on%20the%20Affinity%20Luxury%20Salon%20website%20and%20would%20like%20to%20book%20an%20appointment." data-wa-source target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.instagram.com/makeup_by_neerajsidhu_1/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
-          </div>
+          <div><p class="role">Bridal &amp; occasion makeup artist</p><h3>Neeraj Sidhu</h3></div>
+          <p><span class="years">9 years, 1000+ clients.</span> Bridal, engagement, reception, mehendi and party looks. See his portfolio and packages.</p>
+          <p class="availability" data-availability="neeraj-sidhu" hidden></p>
+          <div class="artist-links"><a class="book" href="neeraj-sidhu/">Portfolio</a><a href="https://wa.me/919501791259?text=Hi%20Neeraj%2C%20I%20found%20you%20on%20the%20Affinity%20Luxury%20Salon%20website%20and%20would%20like%20to%20book%20an%20appointment." data-wa-source target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.instagram.com/makeup_by_neerajsidhu_1/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
         </article>
         <article class="artist reveal">
           <div class="artist-photo" data-artist-photo="saleem-salmani"><span class="artist-initials" aria-hidden="true">SS</span></div>
