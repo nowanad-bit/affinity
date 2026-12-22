@@ -739,54 +739,72 @@ export default {
   "instagram": "ashang_hair_artist",
   "why": [
    {
-    "title": "Cuts, colour & styling",
-    "desc": "Talk through the look you want before you start."
+    "title": "8 years of experience",
+    "desc": "A practised hand for every look."
+   },
+   {
+    "title": "Hair colour",
+    "desc": "Global colour, highlights and colour refreshes."
+   },
+   {
+    "title": "Cuts & hairdos",
+    "desc": "From a fresh cut to an updo for your event."
+   },
+   {
+    "title": "Hair extensions",
+    "desc": "Extra length and volume that blends with your own hair."
    },
    {
     "title": "Book direct",
     "desc": "Message Ashang on WhatsApp to check a slot."
-   },
-   {
-    "title": "See the work first",
-    "desc": "Browse his latest results on Instagram."
    }
   ],
   "tags": [
-   "Haircuts",
    "Hair colour",
-   "Styling"
+   "Haircuts",
+   "Hairdos",
+   "Hair extensions",
+   "Event styling"
   ],
   "quote": "See you in the chair",
-  "card": "Cuts, colour and styling.",
+  "card": "Colour, cuts, hairdos and extensions.",
   "avatar": null,
   "cover": null,
   "phone": "917719581076",
-  "stats": [],
-  "tagline": "Haircuts, colour and styling at Affinity Luxury Salon, Sector 9.",
+  "stats": [
+   {
+    "value": "8 Years",
+    "label": "Experience"
+   }
+  ],
+  "tagline": "Hair colour, cuts, hairdos and extensions — 8 years of experience.",
   "bio": [
-   "Ashang is a hair artist at Affinity Luxury Salon, Sector 9, Chandigarh, offering haircuts, colour and styling."
+   "Ashang is a hair artist at Affinity Luxury Salon, Sector 9, Chandigarh, with 8 years of experience.",
+   "He specialises in hair colour, haircuts, hairdos and hair extensions, from a new shade or a fresh cut to extra length or styling for a wedding or party."
   ],
   "services": [
-   {
-    "title": "Haircuts",
-    "items": [
-     "Haircut",
-     "Restyle",
-     "Consultation"
-    ]
-   },
    {
     "title": "Hair Colour",
     "items": [
      "Global colour",
+     "Highlights",
      "Colour refresh"
     ]
    },
    {
-    "title": "Styling",
+    "title": "Cuts & Hairdos",
     "items": [
-     "Blow-dry & styling",
+     "Haircut & restyle",
+     "Updos & buns",
+     "Curls & waves",
      "Styling for an event"
+    ]
+   },
+   {
+    "title": "Hair Extensions",
+    "items": [
+     "Length & volume",
+     "Extension consultation"
     ]
    }
   ],
