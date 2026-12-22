@@ -26,6 +26,7 @@ const ARTISTS = [
   { id: 'naushad', name: 'Naushad', role: 'Senior hair artist' },
   // defaults: used until staff or the artist save their own settings (Thursday = 4)
   { id: 'jassi', name: 'Jassi', role: 'Hair artist', defaults: { weeklyOff: [4] } },
+  { id: 'ashang', name: 'Ashang', role: 'Hair artist' },
   { id: 'nisha-sharma', name: 'Nisha Sharma', role: 'Makeup artist' },
 ];
 
