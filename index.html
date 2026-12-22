@@ -263,7 +263,12 @@ section[id] { scroll-margin-top: 76px; }
 .artist-links a.book:hover { background: var(--gold-bright); color: #0b0b0b; }
 .artist-links svg { width: 16px; height: 16px; }
 /* A card left alone on the last row sits in the middle */
-@media (min-width: 981px) { .team > .artist:last-child:nth-child(3n+1) { grid-column: 2; } }
+@media (min-width: 981px) {
+  .team { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .team > .artist { grid-column: span 2; }
+  .team > .artist:last-child:nth-child(3n+1) { grid-column: 3 / span 2; }
+  .team > .artist:nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2; }
+}
 @media (max-width: 980px) and (min-width: 621px) { .team > .artist:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 11px); } }
 @media (max-width: 980px) { .team { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .team { grid-template-columns: 1fr; } }
@@ -528,6 +533,13 @@ html.motion .reveal.in { opacity: 1; transform: none; }
           <div class="artist-links"><a class="book" href="jassi/">Portfolio</a><a href="https://wa.me/919855001529?text=Hi%20Jassi%2C%20I%20found%20you%20on%20the%20Affinity%20Luxury%20Salon%20website%20and%20would%20like%20to%20book%20an%20appointment." data-wa-source target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.instagram.com/jassi.hairstylist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
         </article>
         <article class="artist reveal">
+          <div class="artist-photo" data-artist-photo="ashang"><span class="artist-initials" aria-hidden="true">A</span></div>
+          <div><p class="role">Hair artist</p><h3>Ashang</h3></div>
+          <p><span class="years">Hair artist.</span> Cuts, colour and styling.</p>
+          <p class="availability" data-availability="ashang" hidden></p>
+          <div class="artist-links"><a class="book" href="ashang/">Portfolio</a><a href="https://wa.me/917719581076?text=Hi%20Ashang%2C%20I%20found%20you%20on%20the%20Affinity%20Luxury%20Salon%20website%20and%20would%20like%20to%20book%20an%20appointment." data-wa-source target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.instagram.com/ashang_hair_artist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+        </article>
+        <article class="artist reveal">
           <div class="artist-photo" data-artist-photo="nisha-sharma"><span class="artist-initials" aria-hidden="true">NS</span></div>
           <div><p class="role">Makeup artist</p><h3>Nisha Sharma</h3></div>
           <p><span class="years">Certified.</span> Bridal and makeup specialist.</p>
@@ -591,7 +603,7 @@ html.motion .reveal.in { opacity: 1; transform: none; }
             <div class="field">
               <label for="b-artist">Artist</label>
               <select id="b-artist" name="artist" data-artist-phones>
-                <option>Any artist</option><option data-artist="neeraj-sidhu" data-wa="919501791259">Neeraj Sidhu (makeup)</option><option data-artist="saleem-salmani" data-wa="919780422854">Saleem Salmani</option><option data-artist="imran-ahmad" data-wa="919779813285">Imran Ahmad</option><option data-artist="azeem-alvi" data-wa="917696887421">Azeem Alvi</option><option data-artist="naushad" data-wa="919888055835">Naushad</option><option data-artist="jassi" data-wa="919855001529">Jassi</option><option data-artist="nisha-sharma" data-wa="919780823215">Nisha Sharma</option>
+                <option>Any artist</option><option data-artist="neeraj-sidhu" data-wa="919501791259">Neeraj Sidhu (makeup)</option><option data-artist="saleem-salmani" data-wa="919780422854">Saleem Salmani</option><option data-artist="imran-ahmad" data-wa="919779813285">Imran Ahmad</option><option data-artist="azeem-alvi" data-wa="917696887421">Azeem Alvi</option><option data-artist="naushad" data-wa="919888055835">Naushad</option><option data-artist="jassi" data-wa="919855001529">Jassi</option><option data-artist="ashang" data-wa="917719581076">Ashang</option><option data-artist="nisha-sharma" data-wa="919780823215">Nisha Sharma</option>
               </select>
             </div>
           </div>

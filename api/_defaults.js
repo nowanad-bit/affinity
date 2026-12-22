@@ -733,6 +733,67 @@ export default {
    "reel/DZSQnFEItRQ"
   ]
  },
+ "ashang": {
+  "name": "Ashang",
+  "role": "Hair Artist",
+  "instagram": "ashang_hair_artist",
+  "why": [
+   {
+    "title": "Cuts, colour & styling",
+    "desc": "Talk through the look you want before you start."
+   },
+   {
+    "title": "Book direct",
+    "desc": "Message Ashang on WhatsApp to check a slot."
+   },
+   {
+    "title": "See the work first",
+    "desc": "Browse his latest results on Instagram."
+   }
+  ],
+  "tags": [
+   "Haircuts",
+   "Hair colour",
+   "Styling"
+  ],
+  "quote": "See you in the chair",
+  "card": "Cuts, colour and styling.",
+  "avatar": null,
+  "cover": null,
+  "phone": "917719581076",
+  "stats": [],
+  "tagline": "Haircuts, colour and styling at Affinity Luxury Salon, Sector 9.",
+  "bio": [
+   "Ashang is a hair artist at Affinity Luxury Salon, Sector 9, Chandigarh, offering haircuts, colour and styling."
+  ],
+  "services": [
+   {
+    "title": "Haircuts",
+    "items": [
+     "Haircut",
+     "Restyle",
+     "Consultation"
+    ]
+   },
+   {
+    "title": "Hair Colour",
+    "items": [
+     "Global colour",
+     "Colour refresh"
+    ]
+   },
+   {
+    "title": "Styling",
+    "items": [
+     "Blow-dry & styling",
+     "Styling for an event"
+    ]
+   }
+  ],
+  "rates": [],
+  "photos": [],
+  "reels": []
+ },
  "nisha-sharma": {
   "name": "Nisha Sharma",
   "role": "Certified Bridal Makeup Artist",
